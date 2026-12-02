@@ -1,0 +1,29 @@
+{
+  "name": "api-monitor",
+  "version": "0.1.0",
+  "description": "Distributed Uptime and API Monitoring Service",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "worker": "node src/worker.js",
+    "worker:dev": "node --watch src/worker.js",
+    "db:migrate": "node db/migrate.js"
+  },
+  "keywords": [
+    "uptime",
+    "monitoring",
+    "api",
+    "bullmq",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1"
+  }
+}
